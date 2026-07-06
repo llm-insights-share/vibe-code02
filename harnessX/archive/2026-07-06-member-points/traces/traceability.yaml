@@ -1,0 +1,216 @@
+requirements:
+  member/Member points overview portal:
+    scenarios:
+      member opens points overview:
+        tests:
+          - tests/portal-web/member/points/overview.test.tsx
+        code: []
+        status: covered
+      summary API failure shows retry:
+        tests:
+          - tests/portal-web/member/points/overview.test.tsx
+        code: []
+        status: covered
+      summary API unauthorized redirects to login:
+        tests:
+          - tests/portal-web/member/points/overview.test.tsx
+        code: []
+        status: covered
+  member/Member points ledger portal:
+    scenarios:
+      member views default ledger list:
+        tests:
+          - tests/portal-web/member/points/ledger.test.tsx
+        code: []
+        status: covered
+      member applies type filter:
+        tests:
+          - tests/portal-web/member/points/ledger.test.tsx
+        code: []
+        status: covered
+      member expands ledger entry detail:
+        tests:
+          - tests/portal-web/member/points/ledger.test.tsx
+        code: []
+        status: covered
+      empty ledger shows guidance:
+        tests:
+          - tests/portal-web/member/points/ledger.test.tsx
+        code: []
+        status: covered
+      ledger entry detail not found shows error:
+        tests:
+          - tests/portal-web/member/points/ledger.test.tsx
+        code: []
+        status: covered
+      ledger list API failure shows retry:
+        tests:
+          - tests/portal-web/member/points/ledger.test.tsx
+        code: []
+        status: covered
+  member/Member points portal login gate:
+    scenarios:
+      unauthenticated overview redirect:
+        tests:
+          - tests/portal-web/member/points/login-gate.test.tsx
+        code: []
+        status: covered
+      unauthenticated ledger redirect:
+        tests:
+          - tests/portal-web/member/points/login-gate.test.tsx
+        code: []
+        status: covered
+      post-login returns to ledger:
+        tests:
+          - tests/portal-web/member/points/login-gate.test.tsx
+        code: []
+        status: covered
+  points/Member points summary endpoint:
+    scenarios:
+      authenticated member reads summary:
+        tests:
+          - tests/api/member-points-summary.test.ts
+        code: []
+        status: covered
+      frozen member sees zero available balance:
+        tests:
+          - tests/api/member-points-summary.test.ts
+        code: []
+        status: covered
+  points/Member points ledger list endpoint:
+    scenarios:
+      default ledger page:
+        tests:
+          - tests/api/member-points-ledger-list.test.ts
+        code: []
+        status: covered
+      cursor pagination returns next page:
+        tests:
+          - tests/api/member-points-ledger-list.test.ts
+        code: []
+        status: covered
+      empty ledger returns empty items:
+        tests:
+          - tests/api/member-points-ledger-list.test.ts
+        code: []
+        status: covered
+      ledger list rejects limit above maximum:
+        tests:
+          - tests/api/member-points-ledger-list.test.ts
+        code: []
+        status: covered
+  points/Member points ledger filter validation:
+    scenarios:
+      date range exceeds 24 months:
+        tests:
+          - tests/api/member-points-ledger-filter.test.ts
+        code: []
+        status: covered
+      valid type filter applied:
+        tests:
+          - tests/api/member-points-ledger-filter.test.ts
+        code: []
+        status: covered
+  points/Member points ledger entry detail endpoint:
+    scenarios:
+      member opens ledger entry detail:
+        tests:
+          - tests/api/member-points-ledger-detail.test.ts
+        code: []
+        status: covered
+      ledger entry not found:
+        tests:
+          - tests/api/member-points-ledger-detail.test.ts
+        code: []
+        status: covered
+  points/Member points access authorization:
+    scenarios:
+      missing bearer token on summary:
+        tests:
+          - tests/api/member-points-auth.test.ts
+        code: []
+        status: covered
+      cross-member ledger access denied:
+        tests:
+          - tests/api/member-points-auth.test.ts
+        code: []
+        status: covered
+      missing bearer token on ledger list:
+        tests:
+          - tests/api/member-points-auth.test.ts
+        code: []
+        status: covered
+  points/Admin earn rule create endpoint:
+    scenarios:
+      admin creates purchase accrual rule:
+        tests:
+          - tests/admin-web/points/earn-rules.test.tsx
+          - tests/api/admin-earn-rule-create.test.ts
+        code: []
+        status: covered
+      invalid reward payload rejected:
+        tests:
+          - tests/api/admin-earn-rule-create.test.ts
+        code: []
+        status: covered
+      negative reward points rejected:
+        tests:
+          - tests/api/admin-earn-rule-create.test.ts
+        code: []
+        status: covered
+      negative accrual rate rejected:
+        tests:
+          - tests/api/admin-earn-rule-create.test.ts
+        code: []
+        status: covered
+      unauthenticated admin create denied:
+        tests:
+          - tests/api/admin-earn-rule-create.test.ts
+        code: []
+        status: covered
+      member token cannot create earn rule:
+        tests:
+          - tests/api/admin-earn-rule-create.test.ts
+        code: []
+        status: covered
+  points/Admin earn rule update endpoint:
+    scenarios:
+      admin disables earn rule:
+        tests:
+          - tests/admin-web/points/earn-rules.test.tsx
+          - tests/api/admin-earn-rule-update.test.ts
+        code: []
+        status: covered
+      update unknown rule returns 404:
+        tests:
+          - tests/api/admin-earn-rule-update.test.ts
+        code: []
+        status: covered
+      negative reward points on update rejected:
+        tests:
+          - tests/api/admin-earn-rule-update.test.ts
+        code: []
+        status: covered
+      unauthenticated admin update denied:
+        tests:
+          - tests/api/admin-earn-rule-update.test.ts
+        code: []
+        status: covered
+  points/Admin earn rule list endpoint:
+    scenarios:
+      admin lists earn rules with default page size:
+        tests:
+          - tests/admin-web/points/earn-rules.test.tsx
+          - tests/api/admin-earn-rule-list.test.ts
+        code: []
+        status: covered
+      non-admin denied earn rule list:
+        tests:
+          - tests/api/admin-earn-rule-list.test.ts
+        code: []
+        status: covered
+      unauthenticated admin list denied:
+        tests:
+          - tests/api/admin-earn-rule-list.test.ts
+        code: []
+        status: covered

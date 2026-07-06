@@ -1,0 +1,221 @@
+change: member-points
+status: archived
+profile: standard
+touchedDomains:
+  - member
+  - points
+approvals:
+  - gate: spec
+    approver: chen.pm
+    at: 2026-07-06T07:38:15.397Z
+    artifactHash: 767bc8dd995b44ce97a7c6ed08256c3346e011e9b2b6d96f22d02e3538a23748
+waivers: []
+gateHistory:
+  - phase: spec
+    suite: fast
+    at: 2026-07-06T07:20:22.509Z
+    passed: true
+    logHash: bad56b00ed57bc57dacfb5b70897342051c6beeb0e39d65a5cd5cd9c5429994a
+    logLines: 2
+  - phase: spec
+    suite: fast
+    at: 2026-07-06T07:23:01.598Z
+    passed: true
+    logHash: 67d6d8430b474ec8285d58f0ff26da3ea6e77e2c49ecc802e61d1427dff2b407
+    logLines: 4
+  - phase: propose
+    at: 2026-07-06T07:23:06.822Z
+    passed: true
+    logHash: 67d6d8430b474ec8285d58f0ff26da3ea6e77e2c49ecc802e61d1427dff2b407
+    logLines: 4
+  - phase: spec
+    suite: fast
+    at: 2026-07-06T07:23:16.904Z
+    passed: true
+    logHash: 0d5c16dd184673a9cf4b16c9d8833727153d938c268dd7a69af138279a0cf236
+    logLines: 6
+  - phase: design
+    at: 2026-07-06T07:25:35.685Z
+    passed: true
+    logHash: 0d5c16dd184673a9cf4b16c9d8833727153d938c268dd7a69af138279a0cf236
+    logLines: 6
+  - phase: design
+    at: 2026-07-06T07:26:33.006Z
+    passed: true
+    logHash: 0d5c16dd184673a9cf4b16c9d8833727153d938c268dd7a69af138279a0cf236
+    logLines: 6
+  - phase: design
+    at: 2026-07-06T07:27:17.045Z
+    passed: true
+    logHash: 0d5c16dd184673a9cf4b16c9d8833727153d938c268dd7a69af138279a0cf236
+    logLines: 6
+  - phase: design
+    at: 2026-07-06T07:29:55.876Z
+    passed: true
+    logHash: 0d5c16dd184673a9cf4b16c9d8833727153d938c268dd7a69af138279a0cf236
+    logLines: 6
+  - phase: spec
+    suite: fast
+    at: 2026-07-06T07:29:56.520Z
+    passed: true
+    logHash: 482a93ac78c6cee5541332b7c2b2d41600c3de148ddaf78aa878611e46c6b620
+    logLines: 8
+  - phase: plan
+    at: 2026-07-06T07:30:48.272Z
+    passed: false
+    logHash: 482a93ac78c6cee5541332b7c2b2d41600c3de148ddaf78aa878611e46c6b620
+    logLines: 8
+  - phase: plan
+    at: 2026-07-06T07:31:09.408Z
+    passed: false
+    logHash: 482a93ac78c6cee5541332b7c2b2d41600c3de148ddaf78aa878611e46c6b620
+    logLines: 8
+  - phase: spec
+    suite: fast
+    at: 2026-07-06T07:33:45.207Z
+    passed: true
+    logHash: f2969ca630845b36052aa426f4c14777fc8f099de47503a404a8f8fcf565e1de
+    logLines: 10
+  - phase: spec
+    suite: fast
+    at: 2026-07-06T07:36:01.252Z
+    passed: true
+    logHash: 952d03f2656c4430619271e5451f0caf10380006caf77a879a212d15eb80f185
+    logLines: 12
+  - phase: plan
+    at: 2026-07-06T07:36:10.671Z
+    passed: false
+    logHash: 952d03f2656c4430619271e5451f0caf10380006caf77a879a212d15eb80f185
+    logLines: 12
+  - phase: spec
+    suite: fast
+    at: 2026-07-06T07:37:36.702Z
+    passed: true
+    logHash: 8fc456cc61c13939269c76cc1eca607882c42bd1df5bf2ffe5cc73b2e11bfd6f
+    logLines: 14
+  - phase: plan
+    at: 2026-07-06T07:37:55.140Z
+    passed: false
+    logHash: 8fc456cc61c13939269c76cc1eca607882c42bd1df5bf2ffe5cc73b2e11bfd6f
+    logLines: 14
+  - phase: plan
+    at: 2026-07-06T07:38:20.415Z
+    passed: true
+    logHash: 8fc456cc61c13939269c76cc1eca607882c42bd1df5bf2ffe5cc73b2e11bfd6f
+    logLines: 14
+  - phase: apply
+    suite: fast
+    at: 2026-07-06T07:39:18.783Z
+    passed: true
+    logHash: e00c50c164cde4f4f922dc179f126d774f8ba9421253978fd47145e282bdc978
+    logLines: 16
+  - phase: apply
+    suite: fast
+    at: 2026-07-06T07:41:53.265Z
+    passed: true
+    logHash: b4487cdc5cab215fb16152be2c01402d068cbf16cac48f093993f25311a5f68c
+    logLines: 18
+  - phase: apply
+    suite: fast
+    at: 2026-07-06T07:42:28.816Z
+    passed: true
+    logHash: c6f00c361066e4cb1855f9fc9c462d4a8589c619c61ce0cdb4ccca018d04cf9d
+    logLines: 20
+  - phase: apply
+    suite: fast
+    at: 2026-07-06T07:42:39.005Z
+    passed: true
+    logHash: a6b9bcee1b6d10927eb8ba0ec996eec017cc8791aa81cd8992385b8797f40632
+    logLines: 22
+  - phase: apply
+    suite: fast
+    at: 2026-07-06T07:43:13.509Z
+    passed: true
+    logHash: f59a7453a3ea75e7232aca2d1a6d38c6cec78abe13a1757fc04991ddb0bad4bf
+    logLines: 24
+  - phase: apply
+    suite: fast
+    at: 2026-07-06T07:49:33.250Z
+    passed: true
+    logHash: 14e02ae5c82d6917e3237626c0e885211925af2b6749c1779136a6361416699f
+    logLines: 26
+  - phase: apply
+    suite: fast
+    at: 2026-07-06T07:55:56.749Z
+    passed: true
+    logHash: 150cd9eff9181805ea27590e87926d6880b66c7e01d35138a9966e0df4b2c92d
+    logLines: 28
+  - phase: verify
+    suite: verification
+    at: 2026-07-06T07:56:09.445Z
+    passed: false
+    logHash: 2bb3f1dd9f2cdeb15de35f759b791a711a5d88cbff96f627b087c19204d88a8b
+    logLines: 33
+  - phase: verify
+    suite: verification
+    at: 2026-07-06T08:00:39.193Z
+    passed: false
+    logHash: 7314dfff31170777000e60209b7d94a9e3b3ddec559ff763757e4e83e35a15c4
+    logLines: 38
+  - phase: apply
+    suite: fast
+    at: 2026-07-06T08:01:23.699Z
+    passed: true
+    logHash: 649ca0cc7d39efa518e27e6820e689a112a9fbd2a3fc510084e9e507f3461fce
+    logLines: 40
+  - phase: apply
+    suite: fast
+    at: 2026-07-06T08:04:01.754Z
+    passed: true
+    logHash: 7490ad3f991369f8aea97629cab3da04e6065b2de2fd824573d2a9eff4432e51
+    logLines: 42
+  - phase: verify
+    suite: verification
+    at: 2026-07-06T08:04:10.318Z
+    passed: false
+    logHash: d7529791067ca9525e4405a37ccadfd0252f4ebd38978d8ba3a3237b197f1871
+    logLines: 47
+  - phase: verify
+    suite: verification
+    at: 2026-07-06T08:06:58.207Z
+    passed: true
+    logHash: f2e668862567406e8e864542e6d1f09dd0b2c62bbd08a900a6e47e059d9bc14a
+    logLines: 52
+  - phase: archive
+    at: 2026-07-06T08:07:03.865Z
+    passed: true
+    logHash: f2e668862567406e8e864542e6d1f09dd0b2c62bbd08a900a6e47e059d9bc14a
+    logLines: 52
+  - phase: verify
+    suite: verification
+    at: 2026-07-06T08:18:31.437Z
+    passed: true
+    logHash: 44c17a5e787c9f5a31f6cbe2f54782397df8e840d04a385c75c3ad3fcad11dbf
+    logLines: 57
+  - phase: archive
+    at: 2026-07-06T08:18:51.172Z
+    passed: true
+    logHash: 44c17a5e787c9f5a31f6cbe2f54782397df8e840d04a385c75c3ad3fcad11dbf
+    logLines: 57
+  - phase: verify
+    suite: verification
+    at: 2026-07-06T08:21:08.667Z
+    passed: true
+    logHash: 30799b3cc72edfb23f58f035045eb2b4fe0b511a0a049ac02df4d47970976602
+    logLines: 62
+approvedTests:
+  apps/api/tests/member-points-summary.test.ts: 4e08ff18257c4a6cd0453935ebea7e2b7935280a2ee4772045200451a277564a
+  apps/portal-web/tests/member/points/overview.test.tsx: 695cc90f87b7e95a95b3d7d10dad1c5ac4c5933066efe9e60e0b714bc101fd27
+  apps/api/tests/member-points-ledger-list.test.ts: 6b2aac7a1dd4522328b7ed9da0775acdb1148c15007e54ec7f78c5c889b50ee7
+  apps/api/tests/member-points-ledger-filter.test.ts: 9c7b542e292afe89d85ca9a23da1ef7261783ff0099719fdc3d8792673b2fdc9
+  apps/api/tests/member-points-ledger-detail.test.ts: 353808ae4d38ef5141ffbd8e06c66101735c6aaa89a62ce5c3304929e78b0850
+  apps/api/tests/member-points-auth.test.ts: 17d655d33aa3f3ac7d2465a4aa1ca31ed2f9a5c7d5762bade7d44d0ddede43da
+  apps/api/tests/admin-earn-rule-create.test.ts: 6fbcb0913c29ebd7ce883ac41ce1be7f2e8bd6fcc34048621912dc4db1e64f5c
+  apps/api/tests/admin-earn-rule-update.test.ts: f2bfea69475db75eca09228df8d66057f650e965efd77c35e16bdccb109b88b3
+  apps/api/tests/admin-earn-rule-list.test.ts: a4c8aaccea73b528ba6c3091ef07b5c0dbf35c216cfded352079b245ed61ad6d
+  apps/portal-web/tests/member/points/ledger.test.tsx: 201348d558ee3f15246f11b7da0a150893aa450a15668d32a0313cf82114c438
+  apps/portal-web/tests/member/points/login-gate.test.tsx: b17852bdf5b31b2ed6835eacf6cd4d0dbf4a9ed70c043a52172dbcf58e0638ba
+  apps/portal-web/tests/member/points/seo.test.tsx: 948caedfa951e10d8d60a133466b12e12d77ecfe3a8ed3ee11b97d5e78ae42e8
+  tests/api/member-points-summary.test.ts: 4e08ff18257c4a6cd0453935ebea7e2b7935280a2ee4772045200451a277564a
+  tests/portal-web/member/points/overview.test.tsx: 695cc90f87b7e95a95b3d7d10dad1c5ac4c5933066efe9e60e0b714bc101fd27
+contentHash: a130453cb5f97cd05f431eb7e93a68475764b55daf86799ea2c92841e3281340
