@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [
+      {
+        "command": "hx gate hook-check"
+      }
+    ],
+    "preToolUse": [
+      {
+        "command": "node .cursor/hooks/fixture-verify.mjs",
+        "matcher": "Write|StrReplace|Apply_patch"
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": "node .cursor/hooks/fixture-verify.mjs",
+        "matcher": "Write|StrReplace|Apply_patch"
+      }
+    ],
+    "afterFileEdit": [
+      {
+        "command": "node .cursor/hooks/fixture-verify.mjs",
+        "paths": [
+          "tests/fixtures/**",
+          "harnessX/changes/**/meta.yaml"
+        ]
+      }
+    ]
+  }
+}

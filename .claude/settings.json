@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(harnessX/changes/**/meta.yaml)",
+      "Edit(tests/fixtures/**)",
+      "Edit(harnessX/fixtures.lock)",
+      "Edit(harnessX/harness.lock)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "hx fixture verify"
+          }
+        ]
+      }
+    ]
+  }
+}

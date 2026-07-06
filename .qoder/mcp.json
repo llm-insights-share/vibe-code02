@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "harnessx": {
+      "command": "hx",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
