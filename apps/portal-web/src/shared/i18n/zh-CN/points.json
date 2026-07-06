@@ -1,0 +1,29 @@
+{
+  "overview": {
+    "title": "积分中心",
+    "description": "查看可用积分、冻结积分与即将过期积分",
+    "available": "可用积分",
+    "frozen": "冻结积分",
+    "expiring": "30天内过期",
+    "ledgerLink": "积分明细",
+    "skeleton": "加载中"
+  },
+  "ledger": {
+    "title": "积分明细",
+    "description": "查询积分收支流水与变动详情",
+    "empty": "暂无积分流水",
+    "backToOverview": "返回积分中心",
+    "filterType": "类型",
+    "filterSubmit": "筛选",
+    "detail": "详情",
+    "notFound": "流水记录不存在",
+    "relatedOrder": "关联订单"
+  },
+  "error": {
+    "retry": "重试"
+  },
+  "status": {
+    "frozen": "账户已冻结，可用积分暂不可用",
+    "banned": "账户已封禁"
+  }
+}
