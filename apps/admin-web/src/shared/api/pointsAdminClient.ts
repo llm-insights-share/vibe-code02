@@ -11,7 +11,7 @@ export type EarnRule = {
 };
 
 const base = '/api/admin/points';
-const auth = { Authorization: 'Bearer admin:admin1:points:read,points:write' };
+const auth = { Authorization: 'Bearer test.admin.points:write' };
 
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${base}${path}`, {

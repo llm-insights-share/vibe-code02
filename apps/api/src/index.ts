@@ -1,7 +1,7 @@
 import { createApp } from "./app.js";
 
 const { app } = createApp();
-const port = Number(process.env.PORT ?? 3000);
+const port = Number(process.env.PORT ?? 30000);
 app.listen(port, () => {
   console.log(`API listening on :${port}`);
 });

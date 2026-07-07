@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 import { RequireAuth } from './components/RequireAuth';
 import { LoginPage } from './pages/LoginPage';
 
@@ -10,6 +10,7 @@ export function AppRoutes() {
   return (
     <Suspense fallback={<div>Loading...</div>}>
       <Routes>
+        <Route path="/" element={<Navigate to="/member/points" replace />} />
         <Route path="/login" element={<LoginPage />} />
         <Route
           path="/member/points"

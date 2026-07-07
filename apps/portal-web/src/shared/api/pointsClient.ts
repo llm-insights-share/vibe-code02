@@ -28,7 +28,7 @@ async function request<T>(path: string, init?: RequestInit, returnPath?: string)
   const res = await fetch(`${base}${path}`, {
     ...init,
     headers: {
-      Authorization: 'Bearer member:M1',
+      Authorization: 'Bearer test.member.M1',
       ...(init?.headers ?? {}),
     },
   });
