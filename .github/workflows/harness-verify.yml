@@ -22,3 +22,14 @@ jobs:
         run: npx hx trace check --all
       - name: Fixture hash check (FR-025)
         run: npx hx fixture verify
+
+      - name: Hub lock verify
+        run: npm run hx:verify-hub
+      - name: Upstream trace (pilot change)
+        run: npm run hx:trace
+      - name: Full profile sensors (pilot)
+        run: |
+          node harnessX/sensors/prd-validate.mjs harnessX/changes/pilot-notification-center
+          node harnessX/sensors/prototype-coverage.mjs harnessX/changes/pilot-notification-center
+          node harnessX/sensors/detail-design-coverage.mjs harnessX/changes/pilot-notification-center
+          node harnessX/sensors/uat-signoff.mjs harnessX/changes/pilot-notification-center

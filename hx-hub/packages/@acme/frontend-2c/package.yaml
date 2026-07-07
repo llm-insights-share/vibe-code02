@@ -1,0 +1,17 @@
+id: "@acme/frontend-2c"
+version: 1.0.0
+kind: package
+scope: org
+status: enforced
+origin: hub
+description: 2C 消费者前端 bundle
+assets:
+  - id: web-2c-architecture
+    kind: guide.skill
+    source: assets/bundles/frontend-2c/skills/web-2c-architecture.md
+  - id: performance-budget
+    kind: guide.skill
+    source: assets/bundles/frontend-2c/skills/performance-budget.md
+  - id: layering-rules
+    kind: guide.constraint
+    source: assets/bundles/frontend-2c/constraints/layering.yaml

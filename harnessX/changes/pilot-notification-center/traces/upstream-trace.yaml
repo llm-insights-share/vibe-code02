@@ -1,0 +1,12 @@
+change: pilot-notification-center
+profile: full
+chain:
+  - discover.md: ok
+  - prd.md: ok
+  - proposal.md: ok
+  - design.md: ok
+  - detail-design/notifications.md: ok
+  - specs/notifications/spec.md: ok
+  - tasks.md: ok
+  - uat-report.md: ok
+verifiedAt: 2026-07-07T08:30:00.000Z

@@ -1,0 +1,16 @@
+id: discover-template
+kind: guide.template
+category: requirements
+phase: [discover]
+version: 1.0.0
+origin: hub
+status: enforced
+execution: computational
+provenance: []
+metrics: {}
+hub:
+  registry: https://hub.internal.acme.com
+  package: "@acme/full-delivery"
+compatibility:
+  harness: ">=1.0"
+  profiles: [full]

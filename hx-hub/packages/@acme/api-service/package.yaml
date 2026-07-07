@@ -1,0 +1,20 @@
+id: "@acme/api-service"
+version: 1.0.0
+kind: package
+scope: org
+status: enforced
+origin: hub
+description: API 服务领域 bundle
+compatibility:
+  harness: ">=1.0"
+  profiles: [standard, strict, full]
+assets:
+  - id: api-design
+    kind: guide.skill
+    source: assets/bundles/api-service-cn/skills/api-design.md
+  - id: layering-rules
+    kind: guide.constraint
+    source: assets/bundles/api-service-cn/constraints/layering.yaml
+  - id: performance-budget
+    kind: guide.skill
+    source: assets/bundles/api-service-cn/skills/performance-budget.md

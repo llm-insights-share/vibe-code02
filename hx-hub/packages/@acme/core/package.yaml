@@ -1,0 +1,23 @@
+id: "@acme/core"
+version: 1.0.0
+kind: package
+scope: org
+status: enforced
+origin: hub
+description: 通用 HarnessX 资产包（skills、templates、commands）
+compatibility:
+  harness: ">=1.0"
+  profiles: [lite, standard, strict, full]
+assets:
+  - id: coding-conventions
+    kind: guide.skill
+    source: assets/guides/coding-conventions/SKILL.md
+  - id: spec-writing
+    kind: guide.skill
+    source: assets/guides/spec-writing/SKILL.md
+  - id: proposal-template
+    kind: guide.template
+    source: assets/guides/proposal-template/template.md
+  - id: design-template
+    kind: guide.template
+    source: assets/guides/design-template/template.md

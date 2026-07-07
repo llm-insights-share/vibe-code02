@@ -1,0 +1,56 @@
+version: "1.0"
+description: hx-hub 资产发布审批策略（组织内私有）
+
+statusFlow:
+  - draft
+  - review
+  - enforced
+  - deprecated
+
+approvers:
+  guide.skill:
+    required: team-lead
+    minApprovals: 1
+  guide.template:
+    required: team-lead
+    minApprovals: 1
+  guide.command:
+    required: team-lead
+    minApprovals: 1
+  guide.constraint:
+    required: architect
+    minApprovals: 1
+    requiresCompatibilityTest: true
+  sensor.script:
+    required: architect
+    minApprovals: 1
+  sensor.arch:
+    required: architect
+    minApprovals: 1
+  sensor.budget:
+    required: architect
+    minApprovals: 1
+  sensor.fixture:
+    required: architect
+    minApprovals: 1
+  sensor.rubric:
+    required: team-lead
+    minApprovals: 1
+
+scopes:
+  org:
+    description: 全组织可见
+    pull: all-members
+    push: asset-contributors
+  team:
+    description: 团队内可见
+    pull: team-members
+    push: team-members
+  project:
+    description: 项目内可见
+    pull: project-members
+    push: project-members
+
+deprecation:
+  gracePeriodDays: 90
+  notifyOnPull: true

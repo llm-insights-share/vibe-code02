@@ -1,0 +1,17 @@
+id: "@acme/frontend-dashboard"
+version: 1.0.0
+kind: package
+scope: org
+status: enforced
+origin: hub
+description: 管理后台前端 bundle
+assets:
+  - id: ui-architecture
+    kind: guide.skill
+    source: assets/bundles/frontend-dashboard/skills/ui-architecture.md
+  - id: performance-budget
+    kind: guide.skill
+    source: assets/bundles/frontend-dashboard/skills/performance-budget.md
+  - id: layering-rules
+    kind: guide.constraint
+    source: assets/bundles/frontend-dashboard/constraints/layering.yaml

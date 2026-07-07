@@ -1,0 +1,71 @@
+{
+  "version": "1.0.0",
+  "registry": "https://hub.internal.acme.com",
+  "updatedAt": "2026-07-07T00:00:00.000Z",
+  "packages": {
+    "@acme/core": {
+      "version": "1.0.0",
+      "description": "通用 skill、template、command 资产",
+      "scope": "org",
+      "status": "enforced",
+      "path": "packages/@acme/core",
+      "assets": [
+        "coding-conventions",
+        "spec-writing",
+        "proposal-template",
+        "design-template",
+        "cmd-explore",
+        "cmd-propose",
+        "cmd-design",
+        "cmd-spec",
+        "cmd-plan",
+        "cmd-apply",
+        "cmd-verify",
+        "cmd-archive"
+      ]
+    },
+    "@acme/api-service": {
+      "version": "1.0.0",
+      "description": "API 服务领域 bundle",
+      "scope": "org",
+      "status": "enforced",
+      "path": "packages/@acme/api-service",
+      "assets": ["api-design", "layering-rules", "performance-budget"]
+    },
+    "@acme/frontend-dashboard": {
+      "version": "1.0.0",
+      "description": "管理后台前端 bundle",
+      "scope": "org",
+      "status": "enforced",
+      "path": "packages/@acme/frontend-dashboard",
+      "assets": ["ui-architecture", "performance-budget", "layering-rules"]
+    },
+    "@acme/frontend-2c": {
+      "version": "1.0.0",
+      "description": "2C 消费者前端 bundle",
+      "scope": "org",
+      "status": "enforced",
+      "path": "packages/@acme/frontend-2c",
+      "assets": ["web-2c-architecture", "performance-budget", "layering-rules"]
+    },
+    "@acme/full-delivery": {
+      "version": "1.0.0",
+      "description": "full profile 全流程交付 bundle",
+      "scope": "org",
+      "status": "enforced",
+      "path": "packages/@acme/full-delivery",
+      "assets": [
+        "requirements-analysis",
+        "prd-review",
+        "discover-template",
+        "prd-template",
+        "uat-checklist",
+        "cmd-discover",
+        "cmd-prototype",
+        "cmd-prd",
+        "cmd-detail-design",
+        "cmd-uat"
+      ]
+    }
+  }
+}

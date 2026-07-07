@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "lockedAt": "2026-07-07T02:56:20.111Z",
+  "packages": {
+    "@acme/core": {
+      "version": "1.0.0",
+      "digest": "sha256:core-v1-placeholder",
+      "source": "packages/@acme/core"
+    },
+    "@acme/full-delivery": {
+      "version": "1.0.0",
+      "digest": "sha256:@acme/full-delivery-v1.0.0",
+      "source": "packages/@acme/full-delivery"
+    },
+    "@acme/api-service": {
+      "version": "1.0.0",
+      "digest": "sha256:api-service-v1-placeholder",
+      "source": "packages/@acme/api-service"
+    }
+  }
+}

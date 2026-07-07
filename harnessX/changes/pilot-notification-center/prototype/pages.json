@@ -1,0 +1,6 @@
+{
+  "pages": [
+    { "id": "P-001", "name": "通知列表", "route": "/member/notifications" },
+    { "id": "P-002", "name": "通知详情", "route": "/member/notifications/:id" }
+  ]
+}

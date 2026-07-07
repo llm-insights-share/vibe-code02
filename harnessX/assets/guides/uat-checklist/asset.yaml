@@ -1,0 +1,16 @@
+id: uat-checklist
+kind: guide.template
+category: quality
+phase: [uat]
+version: 1.0.0
+origin: hub
+status: enforced
+execution: computational
+provenance: []
+metrics: {}
+hub:
+  registry: https://hub.internal.acme.com
+  package: "@acme/full-delivery"
+compatibility:
+  harness: ">=1.0"
+  profiles: [full]

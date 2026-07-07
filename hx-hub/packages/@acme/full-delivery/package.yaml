@@ -1,0 +1,41 @@
+id: "@acme/full-delivery"
+version: 1.0.0
+kind: package
+scope: org
+status: enforced
+origin: hub
+description: full profile 全流程交付资产包
+compatibility:
+  harness: ">=1.0"
+  profiles: [full]
+assets:
+  - id: requirements-analysis
+    kind: guide.skill
+    source: assets/bundles/full-delivery/skills/requirements-analysis.md
+  - id: prd-review
+    kind: guide.skill
+    source: assets/bundles/full-delivery/skills/prd-review.md
+  - id: discover-template
+    kind: guide.template
+    source: assets/guides/discover-template/template.md
+  - id: prd-template
+    kind: guide.template
+    source: assets/guides/prd-template/template.md
+  - id: uat-checklist
+    kind: guide.template
+    source: assets/guides/uat-checklist/template.md
+  - id: cmd-discover
+    kind: guide.command
+    source: assets/commands/discover.md
+  - id: cmd-prototype
+    kind: guide.command
+    source: assets/commands/prototype.md
+  - id: cmd-prd
+    kind: guide.command
+    source: assets/commands/prd.md
+  - id: cmd-detail-design
+    kind: guide.command
+    source: assets/commands/detail-design.md
+  - id: cmd-uat
+    kind: guide.command
+    source: assets/commands/uat.md

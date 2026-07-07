@@ -119,3 +119,21 @@ core-domains: []
 - Implement task-by-task with fast-suite self-correction: `hx apply <change>`
 - Run the verification suite + traceability: `hx verify <change>`
 - Merge deltas into main specs and archive: `hx archive <change>`
+- Requirements discovery: `hx discover <change>`
+- Prototype design: `hx prototype <change>`
+- PRD writing: `hx prd <change>`
+- Module detail design: `hx detail-design <change>`
+- User acceptance testing: `hx uat <change>`
+- Hub asset pull: `npm run hx -- hub pull <package>`
+- Upstream trace check: `npm run hx -- trace upstream <change>`
+---
+
+# Skill: 需求调研
+
+进行结构化需求调研时使用本 skill。调研框架：业务背景、竞品分析、用户画像、约束识别。每条结论须标注来源。
+
+---
+
+# Skill: PRD 审查
+
+审查 PRD 完整性与逻辑漏洞。检查功能完整性、页面覆盖、验收标准、非功能需求、边界清晰。

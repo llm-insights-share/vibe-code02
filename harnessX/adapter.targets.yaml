@@ -1,0 +1,34 @@
+version: "2.0"
+description: HarnessX adapter v2 — 统一多 IDE 目标映射
+
+targets:
+  cursor:
+    skillsDir: .cursor/skills
+    commandsDir: .cursor/commands
+    rulesFile: .cursor/rules/harnessx.mdc
+    agentsFile: null
+  trae:
+    skillsDir: .trae/skills
+    commandsDir: .trae/commands
+    rulesFile: .trae/rules/project_rules.md
+    agentsFile: .trae/agents.yaml
+  qoder:
+    skillsDir: .qoder/skills
+    commandsDir: .qoder/commands
+    rulesFile: .qoder/rules/harnessx.md
+    agentsFile: null
+  claude:
+    skillsDir: .claude/skills
+    commandsDir: .claude/commands
+    rulesFile: null
+    agentsFile: null
+  codex:
+    skillsDir: .codex/skills
+    commandsDir: .codex/commands
+    rulesFile: null
+    agentsFile: null
+
+sync:
+  incremental: true
+  hashComment: true
+  adapterVersion: "2.0.0"

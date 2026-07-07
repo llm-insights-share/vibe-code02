@@ -6,6 +6,11 @@
   ],
   "scripts": {
     "test": "npm run test --workspaces --if-present",
-    "build": "npm run build --workspaces --if-present"
+    "build": "npm run build --workspaces --if-present",
+    "dev:all": "bash scripts/startup-all.sh",
+    "hx": "node scripts/hx/cli.mjs",
+    "hx:adapter": "node scripts/hx/cli.mjs adapter sync --target all",
+    "hx:verify-hub": "node scripts/hx/cli.mjs hub verify",
+    "hx:trace": "node scripts/hx/cli.mjs trace upstream pilot-notification-center"
   }
 }

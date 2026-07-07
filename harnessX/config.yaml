@@ -1,2 +1,8 @@
 profile: standard
 locale: zh-CN
+hub:
+  registry: https://hub.internal.acme.com
+  scope: org
+  localPath: hx-hub
+  defaultBundles:
+    - "@acme/core"

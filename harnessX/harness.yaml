@@ -1,234 +1,359 @@
-version: "1.0"
+version: '1.0'
 constitution: constitution.md
 profiles:
   lite:
     phases:
-      - propose
-      - apply
-      - archive
+    - propose
+    - apply
+    - archive
     suites:
       apply: fast-lite
   standard:
     phases:
-      - propose
-      - design
-      - spec
-      - plan
-      - apply
-      - verify
-      - archive
+    - propose
+    - design
+    - spec
+    - plan
+    - apply
+    - verify
+    - archive
     suites:
       spec: fast
       apply: fast
       verify: verification
   strict:
     phases:
-      - explore
-      - propose
-      - design
-      - spec
-      - plan
-      - apply
-      - verify
-      - archive
+    - explore
+    - propose
+    - design
+    - spec
+    - plan
+    - apply
+    - verify
+    - archive
     suites:
       spec: fast
       apply: fast
       verify: verification-strict
+  full:
+    phases:
+    - discover
+    - prototype
+    - prd
+    - propose
+    - design
+    - detail-design
+    - spec
+    - plan
+    - apply
+    - verify
+    - uat
+    - archive
+    suites:
+      prd: fast
+      apply: fast
+      verify: verification-strict
+      uat: uat-suite
 suites:
   fast-lite:
-    - spec-validate
+  - spec-validate
   fast:
-    - spec-validate
+  - spec-validate
   verification:
-    - spec-validate
-    - spec-trace
-    - arch-boundary
-    - perf-budget
+  - spec-validate
+  - spec-trace
+  - arch-boundary
+  - perf-budget
   verification-strict:
-    - spec-validate
-    - spec-trace
-    - ai-spec-review
+  - spec-validate
+  - spec-trace
+  - ai-spec-review
+  uat-suite:
+  - uat-signoff
 guides:
-  - id: proposal-template
-    kind: guide.template
-    execution: computational
-    phase:
-      - propose
-    source: assets/guides/proposal-template/template.md
-  - id: design-template
-    kind: guide.template
-    execution: computational
-    phase:
-      - design
-    source: assets/guides/design-template/template.md
-  - id: coding-conventions
-    kind: guide.skill
-    execution: inferential
-    phase:
-      - apply
-    source: assets/guides/coding-conventions/SKILL.md
-  - id: spec-writing
-    kind: guide.skill
-    execution: inferential
-    phase:
-      - propose
-      - spec
-    source: assets/guides/spec-writing/SKILL.md
-  - id: cmd-explore
-    kind: guide.command
-    execution: inferential
-    phase:
-      - explore
-    source: assets/commands/explore.md
-  - id: cmd-propose
-    kind: guide.command
-    execution: inferential
-    phase:
-      - propose
-    source: assets/commands/propose.md
-  - id: cmd-design
-    kind: guide.command
-    execution: inferential
-    phase:
-      - design
-    source: assets/commands/design.md
-  - id: cmd-spec
-    kind: guide.command
-    execution: inferential
-    phase:
-      - spec
-    source: assets/commands/spec.md
-  - id: cmd-plan
-    kind: guide.command
-    execution: inferential
-    phase:
-      - plan
-    source: assets/commands/plan.md
-  - id: cmd-apply
-    kind: guide.command
-    execution: inferential
-    phase:
-      - apply
-    source: assets/commands/apply.md
-  - id: cmd-verify
-    kind: guide.command
-    execution: inferential
-    phase:
-      - verify
-    source: assets/commands/verify.md
-  - id: cmd-archive
-    kind: guide.command
-    execution: inferential
-    phase:
-      - archive
-    source: assets/commands/archive.md
-  - id: api-design
-    kind: guide.skill
-    execution: inferential
-    phase:
-      - design
-      - apply
-    source: assets/bundles/api-service-cn/skills/api-design.md
-  - id: layering-rules
-    kind: guide.constraint
-    execution: computational
-    phase:
-      - apply
-      - verify
-    source: assets/bundles/api-service-cn/constraints/layering.yaml
-  - id: ui-architecture
-    kind: guide.skill
-    execution: inferential
-    phase:
-      - design
-      - apply
-    source: assets/bundles/frontend-dashboard/skills/ui-architecture.md
-  - id: performance-budget
-    kind: guide.skill
-    execution: inferential
-    phase:
-      - design
-      - apply
-      - verify
-    source: assets/bundles/frontend-dashboard/skills/performance-budget.md
-  - id: web-2c-architecture
-    kind: guide.skill
-    execution: inferential
-    phase:
-      - design
-      - apply
-    source: assets/bundles/frontend-2c/skills/web-2c-architecture.md
+- id: proposal-template
+  kind: guide.template
+  execution: computational
+  phase:
+  - propose
+  source: assets/guides/proposal-template/template.md
+- id: design-template
+  kind: guide.template
+  execution: computational
+  phase:
+  - design
+  source: assets/guides/design-template/template.md
+- id: coding-conventions
+  kind: guide.skill
+  execution: inferential
+  phase:
+  - apply
+  source: assets/guides/coding-conventions/SKILL.md
+- id: spec-writing
+  kind: guide.skill
+  execution: inferential
+  phase:
+  - propose
+  - spec
+  source: assets/guides/spec-writing/SKILL.md
+- id: cmd-explore
+  kind: guide.command
+  execution: inferential
+  phase:
+  - explore
+  source: assets/commands/explore.md
+- id: cmd-propose
+  kind: guide.command
+  execution: inferential
+  phase:
+  - propose
+  source: assets/commands/propose.md
+- id: cmd-design
+  kind: guide.command
+  execution: inferential
+  phase:
+  - design
+  source: assets/commands/design.md
+- id: cmd-spec
+  kind: guide.command
+  execution: inferential
+  phase:
+  - spec
+  source: assets/commands/spec.md
+- id: cmd-plan
+  kind: guide.command
+  execution: inferential
+  phase:
+  - plan
+  source: assets/commands/plan.md
+- id: cmd-apply
+  kind: guide.command
+  execution: inferential
+  phase:
+  - apply
+  source: assets/commands/apply.md
+- id: cmd-verify
+  kind: guide.command
+  execution: inferential
+  phase:
+  - verify
+  source: assets/commands/verify.md
+- id: cmd-archive
+  kind: guide.command
+  execution: inferential
+  phase:
+  - archive
+  source: assets/commands/archive.md
+- id: api-design
+  kind: guide.skill
+  execution: inferential
+  phase:
+  - design
+  - apply
+  source: assets/bundles/api-service-cn/skills/api-design.md
+- id: layering-rules
+  kind: guide.constraint
+  execution: computational
+  phase:
+  - apply
+  - verify
+  source: assets/bundles/api-service-cn/constraints/layering.yaml
+- id: ui-architecture
+  kind: guide.skill
+  execution: inferential
+  phase:
+  - design
+  - apply
+  source: assets/bundles/frontend-dashboard/skills/ui-architecture.md
+- id: performance-budget
+  kind: guide.skill
+  execution: inferential
+  phase:
+  - design
+  - apply
+  - verify
+  source: assets/bundles/frontend-dashboard/skills/performance-budget.md
+- id: web-2c-architecture
+  kind: guide.skill
+  execution: inferential
+  phase:
+  - design
+  - apply
+  source: assets/bundles/frontend-2c/skills/web-2c-architecture.md
+- id: discover-template
+  kind: guide.template
+  execution: computational
+  phase:
+  - discover
+  source: assets/guides/discover-template/template.md
+- id: prd-template
+  kind: guide.template
+  execution: computational
+  phase:
+  - prd
+  source: assets/guides/prd-template/template.md
+- id: uat-checklist
+  kind: guide.template
+  execution: computational
+  phase:
+  - uat
+  source: assets/guides/uat-checklist/template.md
+- id: requirements-analysis
+  kind: guide.skill
+  execution: inferential
+  phase:
+  - discover
+  source: assets/bundles/full-delivery/skills/requirements-analysis.md
+- id: prd-review
+  kind: guide.skill
+  execution: inferential
+  phase:
+  - prd
+  source: assets/bundles/full-delivery/skills/prd-review.md
+- id: cmd-discover
+  kind: guide.command
+  execution: inferential
+  phase:
+  - discover
+  source: assets/commands/discover.md
+- id: cmd-prototype
+  kind: guide.command
+  execution: inferential
+  phase:
+  - prototype
+  source: assets/commands/prototype.md
+- id: cmd-prd
+  kind: guide.command
+  execution: inferential
+  phase:
+  - prd
+  source: assets/commands/prd.md
+- id: cmd-detail-design
+  kind: guide.command
+  execution: inferential
+  phase:
+  - detail-design
+  source: assets/commands/detail-design.md
+- id: cmd-uat
+  kind: guide.command
+  execution: inferential
+  phase:
+  - uat
+  source: assets/commands/uat.md
 sensors:
-  - id: spec-validate
-    kind: sensor.script
-    execution: computational
-    phase:
-      - propose
-      - spec
-      - verify
-      - archive
-    trigger: phase
-    builtin: spec-validate
-    on_fail: block
-    max_retries: 0
-    fix_hint: 修正 delta spec 格式；确保每条 Requirement 至少有一个 Scenario，且需求文本符合 EARS 句式
-    timeout_ms: 120000
-  - id: spec-trace
-    kind: sensor.script
-    execution: computational
-    phase:
-      - verify
-    trigger: phase
-    builtin: spec-trace
-    on_fail: block
-    max_retries: 0
-    fix_hint: 为未覆盖的 Scenario 补充测试，或在测试标题中字面引用 Scenario 名称
-    timeout_ms: 120000
-  - id: ai-spec-review
-    kind: sensor.rubric
-    execution: inferential
-    phase:
-      - verify
-    trigger: phase
-    builtin: rubric
-    on_fail: warn
-    max_retries: 0
-    fix_hint: 根据 rubric 评审意见收紧规格表述，消除模糊或不可测量的需求
-    budget_tokens: 8000
-    timeout_ms: 120000
-  - id: fixture-guard
-    kind: sensor.fixture
-    execution: computational
-    trigger: file-save
-    scope:
-      - tests/fixtures/**
-    builtin: fixture-hash
-    on_fail: block
-    max_retries: 0
-    fix_hint: 已批准的 fixture 不可修改；如需变更请通过 waiver 流程重新批准
-    timeout_ms: 120000
-  - id: arch-boundary
-    kind: sensor.arch
-    execution: computational
-    phase:
-      - verify
-    trigger: phase
-    builtin: arch-boundary
-    on_fail: block
-    max_retries: 0
-    fix_hint: 调整 import，使依赖向内指向：routes → services → repositories
-    timeout_ms: 120000
-  - id: perf-budget
-    kind: sensor.budget
-    execution: computational
-    phase:
-      - verify
-    trigger: phase
-    builtin: budget
-    on_fail: warn
-    max_retries: 0
-    fix_hint: 在 design.md 中记录性能影响，或优化热点路径以满足预算
-    timeout_ms: 120000
+- id: spec-validate
+  kind: sensor.script
+  execution: computational
+  phase:
+  - propose
+  - spec
+  - verify
+  - archive
+  trigger: phase
+  builtin: spec-validate
+  on_fail: block
+  max_retries: 0
+  fix_hint: 修正 delta spec 格式；确保每条 Requirement 至少有一个 Scenario，且需求文本符合 EARS 句式
+  timeout_ms: 120000
+- id: spec-trace
+  kind: sensor.script
+  execution: computational
+  phase:
+  - verify
+  trigger: phase
+  builtin: spec-trace
+  on_fail: block
+  max_retries: 0
+  fix_hint: 为未覆盖的 Scenario 补充测试，或在测试标题中字面引用 Scenario 名称
+  timeout_ms: 120000
+- id: ai-spec-review
+  kind: sensor.rubric
+  execution: inferential
+  phase:
+  - verify
+  trigger: phase
+  builtin: rubric
+  on_fail: warn
+  max_retries: 0
+  fix_hint: 根据 rubric 评审意见收紧规格表述，消除模糊或不可测量的需求
+  budget_tokens: 8000
+  timeout_ms: 120000
+- id: fixture-guard
+  kind: sensor.fixture
+  execution: computational
+  trigger: file-save
+  scope:
+  - tests/fixtures/**
+  builtin: fixture-hash
+  on_fail: block
+  max_retries: 0
+  fix_hint: 已批准的 fixture 不可修改；如需变更请通过 waiver 流程重新批准
+  timeout_ms: 120000
+- id: arch-boundary
+  kind: sensor.arch
+  execution: computational
+  phase:
+  - verify
+  trigger: phase
+  builtin: arch-boundary
+  on_fail: block
+  max_retries: 0
+  fix_hint: 调整 import，使依赖向内指向：routes → services → repositories
+  timeout_ms: 120000
+- id: perf-budget
+  kind: sensor.budget
+  execution: computational
+  phase:
+  - verify
+  trigger: phase
+  builtin: budget
+  on_fail: warn
+  max_retries: 0
+  fix_hint: 在 design.md 中记录性能影响，或优化热点路径以满足预算
+  timeout_ms: 120000
+- id: prd-validate
+  kind: sensor.script
+  execution: computational
+  phase:
+  - prd
+  trigger: phase
+  builtin: prd-validate
+  on_fail: block
+  max_retries: 0
+  fix_hint: 补全 prd.md 的 Features/Pages 节，每条功能使用 F-xxx ID，消除模糊表述
+  timeout_ms: 120000
+- id: prototype-coverage
+  kind: sensor.script
+  execution: computational
+  phase:
+  - prototype
+  trigger: phase
+  builtin: prototype-coverage
+  on_fail: warn
+  max_retries: 0
+  fix_hint: 在 prototype/ 目录补充缺失页面的原型图与 pages.json 条目
+  timeout_ms: 120000
+- id: detail-design-coverage
+  kind: sensor.script
+  execution: computational
+  phase:
+  - detail-design
+  trigger: phase
+  builtin: detail-design-coverage
+  on_fail: block
+  max_retries: 0
+  fix_hint: 为每个 touched capability 在 detail-design/ 下创建模块设计文档
+  timeout_ms: 120000
+- id: uat-signoff
+  kind: sensor.script
+  execution: computational
+  phase:
+  - uat
+  trigger: phase
+  builtin: uat-signoff
+  on_fail: block
+  max_retries: 0
+  fix_hint: 完成 uat-report.md 并请求人类执行 hx gate approve --gate uat
+  timeout_ms: 120000
 dependencies: []
 overrides: []
